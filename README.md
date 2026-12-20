@@ -13,6 +13,8 @@
 
 Zwei Seiten A4 mit den wichtigsten Slash-Commands, Tastenkürzeln und CLI-Befehlen für Claude Code, den Coding-Assistenten von Anthropic im Terminal. Die meistgenutzten Befehle sind markiert.
 
+[![Ausschnitt aus Seite 1 des Cheatsheets](Vorschau.png)](Claude%20Code%20Cheatsheet.pdf)
+
 **Download:** [Claude Code Cheatsheet.pdf](Claude%20Code%20Cheatsheet.pdf)
 
 ## Dateien
