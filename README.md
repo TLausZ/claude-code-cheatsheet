@@ -1,15 +1,12 @@
 ```
-  ____ _                 _         ____          _
- / ___| | __ _ _   _  __| | ___   / ___|___   __| | ___
-| |   | |/ _` | | | |/ _` |/ _ \ | |   / _ \ / _` |/ _ \
-| |___| | (_| | |_| | (_| |  __/ | |__| (_) | (_| |  __/
- \____|_|\__,_|\__,_|\__,_|\___|  \____\___/ \__,_|\___|
+ ██████╗██╗      █████╗ ██╗   ██╗██████╗ ███████╗     ██████╗ ██████╗ ██████╗ ███████╗  █████████▓▒░
+██╔════╝██║     ██╔══██╗██║   ██║██╔══██╗██╔════╝    ██╔════╝██╔═══██╗██╔══██╗██╔════╝  ███████▓▒░
+██║     ██║     ███████║██║   ██║██║  ██║█████╗      ██║     ██║   ██║██║  ██║█████╗    █████▓▒░
+██║     ██║     ██╔══██║██║   ██║██║  ██║██╔══╝      ██║     ██║   ██║██║  ██║██╔══╝    ███▓▒░
+╚██████╗███████╗██║  ██║╚██████╔╝██████╔╝███████╗    ╚██████╗╚██████╔╝██████╔╝███████╗  █▓▒░
+ ╚═════╝╚══════╝╚═╝  ╚═╝ ╚═════╝ ╚═════╝ ╚══════╝     ╚═════╝ ╚═════╝ ╚═════╝ ╚══════╝
 
-  ____ _                _       _               _
- / ___| |__   ___  __ _| |_ ___| |__   ___  ___| |_
-| |   | '_ \ / _ \/ _` | __/ __| '_ \ / _ \/ _ \ __|
-| |___| | | |  __/ (_| | |_\__ \ | | |  __/  __/ |_
- \____|_| |_|\___|\__,_|\__|___/_| |_|\___|\___|\__|
+  ╞════ Cheatsheet auf Deutsch, zwei Seiten A4 ════╡
 ```
 
 # Claude Code Cheatsheet auf Deutsch
@@ -28,16 +25,6 @@ Zwei Seiten A4 mit den wichtigsten Slash-Commands, Tastenkürzeln und CLI-Befehl
 | `build.py` | Build-Skript: Markdown zu HTML zu PDF |
 | `terminal.html` | Grafik «Terminal Einstieg» |
 | `fonts/` | Source Serif 4 Display, SIL Open Font License |
-
-## Selbst bauen
-
-Voraussetzung sind Python 3 und Google Chrome unter `/Applications`. Das Skript hat keine weiteren Abhängigkeiten.
-
-```
-python3 build.py
-```
-
-Es liest `Claude Code Cheatsheet.md` und schreibt daraus HTML und PDF. Chrome rendert das PDF headless.
 
 ## Vorlage
 
