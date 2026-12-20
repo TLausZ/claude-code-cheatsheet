@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><title>Terminal Einstieg</title>
+<style>
+  html, body { margin: 0; background: transparent; }
+  body { width: 357px; padding: 0; }
+  .win { border-radius: 9px; overflow: hidden; background: #23292e;
+         font: 10.5px/1.45 Menlo, Monaco, monospace; color: #d8dde0; }
+  .bar { height: 22px; background: #33393e; display: flex; align-items: center; padding: 0 9px; gap: 6px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; }
+  .bar span { flex: 1; text-align: center; margin-right: 46px; color: #aab2b8; font: 600 10.5px -apple-system, "Helvetica Neue", sans-serif; }
+  .body { padding: 10px 12px 9px; }
+  .head { display: flex; gap: 11px; align-items: center; margin-bottom: 10px; }
+  .head svg { width: 38px; flex: none; }
+  .dim { color: #8b959c; }
+  .rule { border-top: 1px solid #4a5258; margin: 7px -12px; }
+  .you { color: #eef1f3; }
+  .you b { color: #8b959c; font-weight: normal; }
+  .ans { display: flex; gap: 7px; margin-top: 2px; }
+  .ans i { color: #D97757; font-style: normal; }
+  code { color: #e9a184; }
+  .cmd { margin: 4px 0 4px 14px; color: #eef1f3; }
+  .cmd b { color: #8b959c; font-weight: normal; }
+  .mode { color: #e3b341; }
+</style></head>
+<body><div class="win">
+  <div class="bar"><div class="dot" style="background:#ff5f57"></div><div class="dot" style="background:#febc2e"></div><div class="dot" style="background:#28c840"></div><span>Claude Code</span></div>
+  <div class="body">
+    <div class="head">
+      <!-- Pixel-Figur nach dem Startbildschirm von Claude Code (Screenshot des Users) -->
+      <svg viewBox="0 0 19 13" shape-rendering="crispEdges" fill="#D97757">
+        <rect x="2" y="0" width="15" height="10"/><rect x="0" y="5" width="2" height="2"/><rect x="17" y="5" width="2" height="2"/>
+        <rect x="2" y="10" width="1" height="3"/><rect x="4" y="10" width="1" height="3"/><rect x="13" y="10" width="1" height="3"/><rect x="15" y="10" width="1" height="3"/>
+        <rect x="5" y="3" width="1" height="2" fill="#23292e"/><rect x="13" y="3" width="1" height="2" fill="#23292e"/>
+      </svg>
+      <div>Claude Code v2.1.331<br><span class="dim">Opus 5.5 · ~/mein-projekt</span></div>
+    </div>
+    <div class="rule"></div>
+    <div class="you"><b>&gt;</b> Wie starte ich Claude Code im Terminal?</div>
+    <div class="rule"></div>
+    <div class="ans"><i>⏺</i><div>Starte Claude Code im Projektordner:
+      <div class="cmd"><b>$</b> cd mein-projekt<br><b>$</b> claude</div>
+      Befehle mit <code>claude …</code> gehören in die Shell, Slash-Commands (<code>/…</code>) und Tastenkürzel in den <span style="white-space:nowrap">Claude-Prompt</span>.</div></div>
+    <div class="rule"></div>
+    <div class="you"><b>&gt;</b> Wie finde ich alle Befehle?</div>
+    <div class="rule"></div>
+    <div class="ans"><i>⏺</i><div>Tippe <code>/</code> im Prompt für alle Slash-Commands, <code>?</code> für die Tastenkürzel und <code>Tabulator</code>, um meinen Vorschlag zu übernehmen.</div></div>
+    <div class="rule"></div>
+    <div class="mode">▸▸ auto mode on <span class="dim">(shift+tab to cycle)</span></div>
+  </div>
+</div></body></html>
